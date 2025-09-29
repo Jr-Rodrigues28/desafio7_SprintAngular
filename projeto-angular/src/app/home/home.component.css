@@ -1,5 +1,21 @@
-.imagem{
-margin-top: 10% ;
-display: flex;
-justify-content: center;
+.texto {
+    justify-content: center;
+    display: flex;
+    position: fixed;
+    align-items: flex-start;
+    color: #000000;
+    width: 50%;
+    height: 50%;
+    font-size: 6rem;
+    background-color: #ffffff;
+    opacity: 0.5;
+    margin: -40px 0px 0px 20rem;
+    font-weight: bold;
 }
+
+.imagem {
+    margin-top: 10% ;
+    display: flex;
+    justify-content: center;
+}
+
